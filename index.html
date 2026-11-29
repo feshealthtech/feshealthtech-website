@@ -1367,7 +1367,7 @@
             <div class="c-demo-panel" id="demo-enc">
               <div class="c-enc-sim-box">
                 <div class="c-enc-header">
-                  <span class="c-enc-badge">🔒 AES-256 Edge Encryption</span>
+                  <span class="c-enc-badge">🔒 Local Sandbox + AES-256-GCM</span>
                   <span class="c-enc-status">🛡️ Zero-Knowledge</span>
                 </div>
                 <div class="c-enc-pipeline">
@@ -1399,7 +1399,7 @@
   ══════════════════════════════════════ -->
   <section class="marquee-section c-trust" aria-label="Trust Indicators">
     <div class="marquee-track" id="marqueeTrack">
-      <div class="marquee-item"><span class="mi-icon">🔐</span> Local AES-256 Encryption</div>
+      <div class="marquee-item"><span class="mi-icon">🔐</span> Local Sandbox &amp; AES-256-GCM Backups</div>
       <span class="marquee-sep">✦</span>
       <div class="marquee-item"><span class="mi-icon">📡</span> Works 100% Offline</div>
       <span class="marquee-sep">✦</span>
@@ -1481,7 +1481,7 @@
         <div class="c-pipe-node" data-node="node-4-desc">
           <span class="c-node-icon">💾</span>
           <span class="c-node-title">4. Sovereign Storage</span>
-          <span class="c-node-sub">AES-256 Isar DB</span>
+          <span class="c-node-sub">Local Sandbox + AES-256</span>
         </div>
       </div>
 
@@ -1493,15 +1493,15 @@
         </div>
         <div class="c-inspector-content" id="node-2-desc">
           <h3>🧮 2. Offline Local Engine (0ms Latency)</h3>
-          <p>The mathematical programming and nutritional calculators engine (BMI, BMR, TDEE, Z-Score) is written in Dart/Flutter Native and integrated into the app, providing instantaneous 0-millisecond performance even without internet access.</p>
+          <p>The mathematical programming and nutritional calculators engine (BMI, BMR, TDEE, Z-Score) runs natively on-device inside the app, providing instantaneous performance even without internet access.</p>
         </div>
         <div class="c-inspector-content" id="node-3-desc">
           <h3>📷 3. Stateless Memory Optical OCR Engine</h3>
-          <p>When capturing lab results, the image is transmitted via encrypted HTTPS channels to the optical processing service, and is immediately flushed from memory without retaining any logs or being used for training.</p>
+          <p>When capturing lab results, the specialist first redacts personal identifiers inside the built-in Privacy Crop &amp; Redact Editor (which strips EXIF metadata), then the prepared image is relayed via HTTPS/TLS in transient server memory without disk storage to Google Gemini Paid API (prohibited from model training).</p>
         </div>
         <div class="c-inspector-content" id="node-4-desc">
-          <h3>💾 4. Encrypted Sovereign Storage (AES-256 Isar DB)</h3>
-          <p>The local Isar database is key-encrypted using AES-256 and stored exclusively on your device's internal memory. You alone hold the decryption key; not even the company can access it.</p>
+          <h3>💾 4. Sovereign Local Storage &amp; AES-256-GCM Backups</h3>
+          <p>Clinical records reside exclusively inside your device's operating-system isolated App Sandbox (protected by OS disk encryption when locked), while optional clinic backups and Murshid Companion synchronization are sealed with AES-256-GCM &amp; X25519 encryption using keys and PINs held solely by the practitioner.</p>
         </div>
       </div>
 
@@ -1592,7 +1592,7 @@
           </div>
           <div class="c-feature-item">
             <span class="fi-icon">🔒</span>
-            Fully encrypted local storage — AES-256 + Isar DB
+            Isolated local device storage + AES-256-GCM encrypted backups &amp; E2EE sync
           </div>
           <div class="c-feature-item">
             <span class="fi-icon">📡</span>
@@ -1645,7 +1645,7 @@
               <span><strong>Localized Calculators</strong> — BMR · TDEE · BMI · Z-Score</span>
             </div>
             <div style="text-align:center;padding:4px 0;font-size:0.6rem;color:rgba(255,255,255,0.3);">
-              🔒 All data is locally encrypted with AES-256
+              🔒 Local Sandbox + AES-256-GCM Backups &amp; E2EE Sync
             </div>
           </div>
 
@@ -1704,7 +1704,7 @@
         <div class="c-tech-icon">🔒</div>
         <h3 class="c-tech-title">Zero-Knowledge Architecture</h3>
         <p class="c-tech-desc">
-          Patient data is stored exclusively on the practitioner's device with AES-256 encryption via the local Isar database. We do not hold the decryption keys nor do we access any personal data — granting the practitioner absolute sovereignty over their clinic's data.
+          Patient data is stored exclusively inside your device's isolated App Sandbox (protected by OS disk encryption when locked), while optional clinic backups and Companion sync use AES-256-GCM &amp; X25519 encryption. We do not hold decryption keys or access clinical files — granting the practitioner full sovereignty over clinic data.
         </p>
       </div>
 
@@ -1712,7 +1712,7 @@
         <div class="c-tech-icon">📷</div>
         <h3 class="c-tech-title">Optical Character Recognition (OCR) Engine</h3>
         <p class="c-tech-desc">
-          An intelligent reading engine that extracts numbers and texts from lab results via an encrypted API (HTTPS/TLS) in real-time, without storing or training on the data — immediate in-memory processing followed by automatic deletion.
+          An intelligent reading workflow featuring a built-in Privacy Crop &amp; Redact Editor (with EXIF stripping) that relays reviewed images in transient server RAM over HTTPS/TLS to Google Gemini Paid API (prohibited from model training) with zero document storage on company servers.
         </p>
       </div>
 
@@ -1720,7 +1720,7 @@
         <div class="c-tech-icon">🧮</div>
         <h3 class="c-tech-title">Offline Localized Calculators</h3>
         <p class="c-tech-desc">
-          High-precision local computational engines operating entirely on-device without internet: nutritional macro calculators, pediatric growth charts (Z-Score), and food-drug interactions — all scientifically documented and reviewed by specialists.
+          High-precision local computational engines operating entirely on-device without internet: nutritional macro calculators, pediatric growth charts (Z-Score), and a clinical pharmacology reference directory — all scientifically documented for licensed specialists.
         </p>
       </div>
 
