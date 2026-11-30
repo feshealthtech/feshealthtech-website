@@ -79,7 +79,7 @@
       <div class="footer-brand">
         <img src="${R}assets/logo.webp" alt="FES HealthTech" class="footer-logo" width="185" height="32" loading="lazy" />
         <p class="footer-brand-text">
-          FES HealthTech — A premier health-tech firm specializing in intelligent clinic management platforms and digital healthcare solutions globally. We believe technology should empower practitioners, not complicate their workflows.
+          FES HealthTech — An independent global health-tech software platform specializing in intelligent clinic management systems and privacy-first digital healthcare solutions. We believe technology should empower practitioners, not complicate their workflows.
         </p>
         <div class="footer-social">
           <div class="footer-social-link" title="X (Twitter)" role="button">𝕏</div>
@@ -117,7 +117,7 @@
  
     <div class="footer-bottom">
       <p class="footer-copy">
-        © <span id="footerYear">2026</span> FES Medical Software Technology. All rights reserved.
+        © <span id="footerYear">2026</span> FES HealthTech. All rights reserved.
       </p>
       <div class="footer-bottom-links">
         <a href="${R}pages/privacy.html">Privacy Policy</a>
