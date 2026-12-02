@@ -316,7 +316,7 @@
     banner.className = 'cookie-banner';
     banner.innerHTML = `
       <p class="cookie-text">
-        🔒 Our website uses medical-grade cookies to enhance performance and analyze traffic. By continuing to browse, you consent to our use of cookies. For more information, read our <a href="${R}pages/privacy.html">Privacy Policy</a>.
+        🔒 This website uses strictly necessary browser storage to remember your preferences and protect contact form submissions, with zero advertising or analytics tracking cookies. For more details, read our <a href="${R}pages/privacy.html">Privacy Policy</a>.
       </p>
       <div class="cookie-btn-group">
         <button class="cookie-btn cookie-reject" id="cookieReject">Close</button>

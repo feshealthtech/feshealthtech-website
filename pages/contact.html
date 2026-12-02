@@ -789,11 +789,11 @@
                     <label class="form-label" for="phone">Phone Number *</label>
                     <div class="phone-input-wrapper" id="phoneInputWrapper">
                       <div class="country-select-trigger" id="countryTrigger" title="Select Country Code">
-                        <span class="country-flag" id="selectedFlag">🇸🇦</span>
-                        <span class="country-dial" id="selectedDial">+966</span>
+                        <span class="country-flag" id="selectedFlag">🇬🇧</span>
+                        <span class="country-dial" id="selectedDial">+44</span>
                       </div>
                       <input class="phone-number-input" type="tel" id="phone" name="phone"
-                        placeholder="50 000 0000" required autocomplete="tel" />
+                        placeholder="Phone number" required autocomplete="tel" />
                       
                       <!-- Country Dropdown List -->
                       <div class="country-dropdown-list" id="countryDropdown">
@@ -1088,8 +1088,8 @@
         { nameAr: 'جزر مارشال', nameEn: 'Marshall Islands', dialCode: '+692', code: 'MH', flag: '🇲🇭', minLength: 7, maxLength: 7 }
       ];
 
-      // Selected Country (Defaults to Saudi Arabia)
-      let selectedCountry = countries.find(c => c.code === 'SA') || countries[0];
+      // Selected Country (Defaults to UK on international English corporate page)
+      let selectedCountry = countries.find(c => c.code === 'GB') || countries[0];
 
       const form = document.getElementById('contactForm');
       const formContainer = document.getElementById('contactFormContainer');
